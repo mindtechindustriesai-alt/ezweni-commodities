@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes" />
-  <title>Ezweni Commodities · Africa's Trusted Commodity Partner</title>
-  <link rel="icon" href="https://os.md/78MTS.png" type="image/png" />
+  <title>Africom Exchange · Africa's Trusted Commodity Partner</title>
+  <!-- <link rel="icon" href="https://os.md/78MTS.png" type="image/png" /> --> <!-- REMOVED LOGO -->
 
   <!-- Google Fonts — Aurum-inspired: Playfair Display + Inter -->
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,800;0,900;1,700&family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
@@ -161,7 +161,7 @@
     }
 
     /* =====================================================
-              NAVBAR
+              NAVBAR — NO LOGO, BIGGER BRAND
               ===================================================== */
     .navbar {
       display: flex;
@@ -177,24 +177,21 @@
       flex-wrap: wrap;
       gap: 16px;
     }
-    .navbar .logo {
+    .navbar .brand {
       display: flex;
       align-items: center;
       gap: 14px;
       text-decoration: none;
     }
-    .navbar .logo img {
-      height: 50px;
-      width: auto;
-      filter: drop-shadow(0 0 24px rgba(212, 175, 55, 0.15));
-    }
-    .navbar .logo span {
+    /* BIGGER FONT — NO LOGO */
+    .navbar .brand span {
       font-family: var(--font-heading);
-      font-weight: 700;
-      font-size: 24px;
+      font-weight: 800;
+      font-size: 36px;
       color: var(--gold);
-      letter-spacing: 0.5px;
+      letter-spacing: 1.5px;
       font-style: italic;
+      text-shadow: 0 0 30px rgba(212, 175, 55, 0.15);
     }
     .nav-links {
       display: flex;
@@ -349,7 +346,7 @@
     }
 
     /* =====================================================
-              CATEGORIES
+              CATEGORIES — UPDATED: ONLY MINERALS & VEHICLES
               ===================================================== */
     .categories {
       padding: 80px 0;
@@ -361,9 +358,12 @@
     }
     .category-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
       gap: 24px;
       margin-top: 40px;
+      max-width: 600px;
+      margin-left: auto;
+      margin-right: auto;
     }
     .category-item {
       text-align: center;
@@ -397,7 +397,7 @@
     }
 
     /* =====================================================
-              REAL-TIME STOCK (NEW)
+              REAL-TIME STOCK (ENHANCED)
               ===================================================== */
     .stock-section {
       padding: 80px 0;
@@ -529,153 +529,7 @@
     }
 
     /* =====================================================
-              FEATURED LISTINGS (keep original)
-              ===================================================== */
-    .listings {
-      padding: 80px 0;
-      margin: 0 24px 60px;
-    }
-    .listing-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
-      gap: 28px;
-    }
-    .listing-card {
-      border-radius: 24px;
-      overflow: hidden;
-      background: rgba(255, 255, 255, 0.03);
-      backdrop-filter: blur(14px);
-      border: 1px solid rgba(212, 175, 55, 0.06);
-      transition: all 0.35s;
-    }
-    .listing-card:hover {
-      border-color: var(--gold);
-      transform: translateY(-6px);
-      box-shadow: 0 16px 48px rgba(0, 0, 0, 0.4);
-    }
-    .listing-card .img-placeholder {
-      height: 200px;
-      background: linear-gradient(135deg, #1A2A3A, #0A0F1A);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      color: var(--gold);
-      font-size: 52px;
-      border-bottom: 1px solid rgba(212, 175, 55, 0.06);
-    }
-    .listing-card .body {
-      padding: 24px;
-    }
-    .listing-card .body .tag {
-      display: inline-block;
-      padding: 4px 16px;
-      border-radius: 40px;
-      background: rgba(212, 175, 55, 0.10);
-      color: var(--gold);
-      font-size: 11px;
-      font-weight: 600;
-      letter-spacing: 0.5px;
-      text-transform: uppercase;
-      margin-bottom: 10px;
-    }
-    .listing-card .body h3 {
-      font-family: var(--font-heading);
-      font-size: 20px;
-      font-weight: 700;
-      margin-bottom: 6px;
-    }
-    .listing-card .body .location {
-      font-size: 13px;
-      color: var(--text-secondary);
-      margin-bottom: 12px;
-    }
-    .listing-card .body .price {
-      font-family: var(--font-heading);
-      font-size: 26px;
-      font-weight: 800;
-      color: var(--gold);
-      margin-bottom: 12px;
-    }
-    .listing-card .body .meta {
-      display: flex;
-      justify-content: space-between;
-      font-size: 13px;
-      color: var(--text-secondary);
-      border-top: 1px solid rgba(255, 255, 255, 0.04);
-      padding-top: 14px;
-    }
-
-    /* =====================================================
-              WHY EZWENI
-              ===================================================== */
-    .why-section {
-      padding: 80px 0;
-      margin: 0 24px 60px;
-      border-radius: 40px;
-      background: linear-gradient(145deg, rgba(10, 15, 26, 0.85), rgba(10, 15, 26, 0.95)),
-        url('https://i.ibb.co/QjC23W2x/about-bg.jpg') center/cover no-repeat;
-      border: 1px solid rgba(212, 175, 55, 0.06);
-    }
-    .why-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-      gap: 28px;
-      margin-top: 40px;
-    }
-    .why-item {
-      text-align: center;
-      padding: 32px 20px;
-    }
-    .why-item .number {
-      font-family: var(--font-heading);
-      font-size: 48px;
-      font-weight: 800;
-      color: var(--gold);
-      opacity: 0.7;
-    }
-    .why-item h4 {
-      font-size: 18px;
-      font-weight: 700;
-      margin: 12px 0 6px;
-      font-family: var(--font-heading);
-    }
-    .why-item p {
-      font-size: 14px;
-      color: var(--text-secondary);
-    }
-
-    /* =====================================================
-              AFFILIATIONS
-              ===================================================== */
-    .affiliations {
-      padding: 60px 0;
-      margin: 0 24px 60px;
-      border-radius: 40px;
-      background: rgba(255, 255, 255, 0.02);
-      border: 1px solid rgba(212, 175, 55, 0.05);
-    }
-    .affil-grid {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: center;
-      gap: 40px 56px;
-      margin-top: 28px;
-    }
-    .affil-item {
-      font-size: 14px;
-      font-weight: 500;
-      color: var(--text-secondary);
-      letter-spacing: 0.5px;
-      text-align: center;
-    }
-    .affil-item .flag {
-      font-size: 28px;
-      display: block;
-      margin-bottom: 4px;
-    }
-
-    /* =====================================================
-              CONTACT — WITH GOOGLE MAP
+              CONTACT — UPDATED: FOURWAYS MAP + NEW INFO
               ===================================================== */
     .contact-section {
       padding: 80px 0;
@@ -751,6 +605,75 @@
     }
 
     /* =====================================================
+              WHY EZWENI (KEPT)
+              ===================================================== */
+    .why-section {
+      padding: 80px 0;
+      margin: 0 24px 60px;
+      border-radius: 40px;
+      background: linear-gradient(145deg, rgba(10, 15, 26, 0.85), rgba(10, 15, 26, 0.95)),
+        url('https://i.ibb.co/QjC23W2x/about-bg.jpg') center/cover no-repeat;
+      border: 1px solid rgba(212, 175, 55, 0.06);
+    }
+    .why-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 28px;
+      margin-top: 40px;
+    }
+    .why-item {
+      text-align: center;
+      padding: 32px 20px;
+    }
+    .why-item .number {
+      font-family: var(--font-heading);
+      font-size: 48px;
+      font-weight: 800;
+      color: var(--gold);
+      opacity: 0.7;
+    }
+    .why-item h4 {
+      font-size: 18px;
+      font-weight: 700;
+      margin: 12px 0 6px;
+      font-family: var(--font-heading);
+    }
+    .why-item p {
+      font-size: 14px;
+      color: var(--text-secondary);
+    }
+
+    /* =====================================================
+              HOW IT WORKS (AFFILIATIONS STYLE)
+              ===================================================== */
+    .affiliations {
+      padding: 60px 0;
+      margin: 0 24px 60px;
+      border-radius: 40px;
+      background: rgba(255, 255, 255, 0.02);
+      border: 1px solid rgba(212, 175, 55, 0.05);
+    }
+    .affil-grid {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 40px 56px;
+      margin-top: 28px;
+    }
+    .affil-item {
+      font-size: 14px;
+      font-weight: 500;
+      color: var(--text-secondary);
+      letter-spacing: 0.5px;
+      text-align: center;
+    }
+    .affil-item .flag {
+      font-size: 28px;
+      display: block;
+      margin-bottom: 4px;
+    }
+
+    /* =====================================================
               FOOTER
               ===================================================== */
     .footer {
@@ -808,6 +731,9 @@
       .nav-links {
         justify-content: center;
       }
+      .navbar .brand span {
+        font-size: 28px;
+      }
     }
     @media (max-width: 600px) {
       .hero-content h1 {
@@ -822,6 +748,9 @@
       .navbar {
         margin: 8px 8px 16px;
         padding: 14px 16px;
+      }
+      .navbar .brand span {
+        font-size: 24px;
       }
       .hero,
       .categories,
@@ -841,7 +770,7 @@
         grid-template-columns: 1fr;
       }
       .category-grid {
-        grid-template-columns: repeat(2, 1fr);
+        grid-template-columns: 1fr;
       }
       .why-grid {
         grid-template-columns: 1fr;
@@ -862,12 +791,11 @@
 <body>
 
   <!-- ============================================================
-  NAVIGATION
+  NAVIGATION — NEW NAME, BIGGER FONT, NO LOGO
   ============================================================ -->
   <nav class="navbar glass">
-    <a href="#" class="logo">
-      <img src="https://os.md/78MTS.png" alt="Ezweni Commodities" />
-      <span>Ezweni</span>
+    <a href="#" class="brand">
+      <span>Africom Exchange</span>
     </a>
     <ul class="nav-links">
       <li><a href="#commodities">Commodities</a></li>
@@ -923,28 +851,32 @@
   </div>
 
   <!-- ============================================================
-  CATEGORIES
+  CATEGORIES — UPDATED: ONLY MINERALS & VEHICLES
   ============================================================ -->
   <section class="categories" id="commodities">
     <div class="container">
       <div class="section-header">
         <span class="label">Browse by Category</span>
         <h2>The Full African Commodity Spectrum</h2>
-        <p>From deep-earth minerals to prime agricultural land — every asset class, fully verified.</p>
+        <p>From deep-earth minerals to heavy equipment — fully verified.</p>
       </div>
       <div class="category-grid">
-        <a href="#stock" class="category-item"><span class="icon">⛏️</span><span class="name">Minerals &amp; Mining</span><span class="desc">Gold, Platinum, Coal, Iron Ore</span></a>
-        <a href="#" class="category-item"><span class="icon">🌾</span><span class="name">Agricultural</span><span class="desc">Citrus, Maize, Coffee, Cooking Oil</span></a>
-        <a href="#" class="category-item"><span class="icon">🚜</span><span class="name">Heavy Machinery</span><span class="desc">Drill Rigs, Excavators, Plant</span></a>
-        <a href="#" class="category-item"><span class="icon">🏢</span><span class="name">Property &amp; Warehouse</span><span class="desc">Commercial, Industrial, Land</span></a>
-        <a href="#" class="category-item"><span class="icon">🚛</span><span class="name">Vehicles &amp; Transport</span><span class="desc">Cars, Trucks, Mining Fleets</span></a>
-        <a href="#" class="category-item"><span class="icon">📦</span><span class="name">General Goods &amp; Hire</span><span class="desc">Aluminium, Machinery, Computers</span></a>
+        <a href="#stock" class="category-item">
+          <span class="icon">⛏️</span>
+          <span class="name">Minerals &amp; Mining</span>
+          <span class="desc">Coal, Iron Ore, Platinum, Chrome</span>
+        </a>
+        <a href="#stock" class="category-item">
+          <span class="icon">🚛</span>
+          <span class="name">Vehicles &amp; Transport</span>
+          <span class="desc">Trucks, Mining Fleets, General Logistics</span>
+        </a>
       </div>
     </div>
   </section>
 
   <!-- ============================================================
-  REAL-TIME STOCK — NEW ENHANCED SECTION
+  REAL-TIME STOCK — ENHANCED
   ============================================================ -->
   <section class="stock-section" id="stock">
     <div class="container">
@@ -1027,7 +959,7 @@
           </div>
         </div>
 
-        <!-- ADDITIONAL STOCK: COAL (example) -->
+        <!-- COAL -->
         <div class="stock-card">
           <div class="stock-img" style="background-image: url('https://i.ibb.co/fD0nz3y/coal.jpg'); background-size: cover; background-position: center;">
             <span class="tag">🪨 Thermal Coal</span>
@@ -1070,65 +1002,14 @@
   </section>
 
   <!-- ============================================================
-  FEATURED LISTINGS (ORIGINAL — KEPT FOR CONTEXT)
-  ============================================================ -->
-  <section class="listings" id="listings">
-    <div class="container">
-      <div class="section-header">
-        <span class="label">Live Listings</span>
-        <h2>Featured Assets</h2>
-        <p>Verified stock available now — ready for international buyers.</p>
-      </div>
-      <div class="listing-grid">
-        <!-- Listing 1: Platinum -->
-        <div class="listing-card glass">
-          <div class="img-placeholder">💠</div>
-          <div class="body">
-            <span class="tag">💎 Premium · Minerals</span>
-            <h3>Platinum Group Metals — Bushveld Complex</h3>
-            <div class="location">🇿🇦 Limpopo, South Africa</div>
-            <div class="price">$1,637.50 / oz</div>
-            <p style="font-size:14px;color:var(--text-secondary);margin-bottom:12px;">70-80% of world's reserves. Catalytic converter &amp; hydrogen fuel cell grade.</p>
-            <div class="meta"><span>1,200 oz available</span><span>🔒 Verified</span></div>
-          </div>
-        </div>
-        <!-- Listing 2: Gold -->
-        <div class="listing-card glass">
-          <div class="img-placeholder">🥇</div>
-          <div class="body">
-            <span class="tag">⭐ High-Grade · Minerals</span>
-            <h3>Premium Gold Ore — Witwatersrand Basin</h3>
-            <div class="location">🇿🇦 Johannesburg, South Africa</div>
-            <div class="price">$4,093.60 / oz</div>
-            <p style="font-size:14px;color:var(--text-secondary);margin-bottom:12px;">High-grade ore with assay reports available. Deepest mines in the world.</p>
-            <div class="meta"><span>50 tonnes batch</span><span>🔒 Verified</span></div>
-          </div>
-        </div>
-        <!-- Listing 3: Citrus -->
-        <div class="listing-card glass">
-          <div class="img-placeholder">🍊</div>
-          <div class="body">
-            <span class="tag">🌱 Premium · Agricultural</span>
-            <h3>Fresh Citrus — Valencia &amp; Navel Oranges</h3>
-            <div class="location">🇿🇦 Limpopo / Western Cape</div>
-            <div class="price">$42B (2025 export value)</div>
-            <p style="font-size:14px;color:var(--text-secondary);margin-bottom:12px;">55% of SA fruit exports. Premium grade for EU, UK, China, India.</p>
-            <div class="meta"><span>100+ containers</span><span>🔒 Verified</span></div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============================================================
-  WHY EZWENI
+  WHY AFRICOM EXCHANGE
   ============================================================ -->
   <section class="why-section" id="about">
     <div class="container">
       <div class="section-header">
-        <span class="label">Why Ezweni</span>
+        <span class="label">Why Africom Exchange</span>
         <h2>The Standard for Continental Trade</h2>
-        <p>Ezweni Commodities was founded to solve a fundamental problem in African trade: the absence of a trusted, verified, centrally coordinated marketplace.</p>
+        <p>Africom Exchange was founded to solve a fundamental problem in African trade: the absence of a trusted, verified, centrally coordinated marketplace.</p>
       </div>
       <div class="why-grid">
         <div class="why-item"><div class="number">100%</div><h4>Verification Rate</h4><p>Every listing undergoes rigorous document and identity verification.</p></div>
@@ -1142,14 +1023,14 @@
   </section>
 
   <!-- ============================================================
-  HOW IT WORKS
+  HOW IT WORKS (AFFILIATIONS STYLE)
   ============================================================ -->
   <section class="affiliations" id="how-it-works">
     <div class="container">
       <div class="section-header">
         <span class="label">Process</span>
         <h2>The Buyer's Trade Flow</h2>
-        <p>International commodity trade, simplified. From enquiry to delivery — fully coordinated by Ezweni.</p>
+        <p>International commodity trade, simplified. From enquiry to delivery — fully coordinated by Africom Exchange.</p>
       </div>
       <div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(200px,1fr)); gap:24px; margin-top:32px;">
         <div class="glass-card" style="text-align:center;"><span style="font-size:34px;font-weight:800;color:var(--gold);font-family:var(--font-heading);">01</span><h4 style="margin:10px 0 4px;font-family:var(--font-heading);">Soft Offer / FCO</h4><p style="font-size:13px;color:var(--text-secondary);">Buyer receives product details and pricing.</p></div>
@@ -1174,7 +1055,7 @@
       <div class="section-header">
         <span class="label">Strategic Alliances</span>
         <h2>Industry Affiliates &amp; Official Associations</h2>
-        <p>Ezweni Commodities operates within recognised industry frameworks and maintains formal affiliations with key bodies governing African trade.</p>
+        <p>Africom Exchange operates within recognised industry frameworks and maintains formal affiliations with key bodies governing African trade.</p>
       </div>
       <div class="affil-grid">
         <div class="affil-item"><span class="flag">🇿🇦</span> SAMSMINA</div>
@@ -1189,7 +1070,7 @@
   </section>
 
   <!-- ============================================================
-  CONTACT — WITH GOOGLE MAP
+  CONTACT — UPDATED: FOURWAYS MAP, NEW EMAILS & PHONE
   ============================================================ -->
   <section class="contact-section" id="contact">
     <div class="container">
@@ -1210,22 +1091,22 @@
           </form>
         </div>
         <div class="contact-info">
-          <div class="info-item"><i class="fas fa-envelope"></i><div><strong>Email</strong><br><a href="mailto:justicetsprop@gmail.com" style="color:var(--gold);">justicetsprop@gmail.com</a></div></div>
-          <div class="info-item"><i class="fas fa-phone-alt"></i><div><strong>Phone / WhatsApp</strong><br><a href="tel:+27735166652" style="color:var(--gold);">073 516 6652</a></div></div>
-          <div class="info-item"><i class="fas fa-map-marker-alt"></i><div><strong>Address</strong><br><span style="color:var(--text-secondary);">Rocla Road, Crystal Park, South Africa</span></div></div>
+          <div class="info-item"><i class="fas fa-envelope"></i><div><strong>Email</strong><br><a href="mailto:info@techpro-inv.co.za" style="color:var(--gold);">info@techpro-inv.co.za</a><br><a href="mailto:mzolisi@techpro-inv.co.za" style="color:var(--gold);">mzolisi@techpro-inv.co.za</a></div></div>
+          <div class="info-item"><i class="fas fa-phone-alt"></i><div><strong>Phone / WhatsApp</strong><br><a href="tel:+27735166652" style="color:var(--gold);">073 516 6652</a><br><a href="tel:+27614173018" style="color:var(--gold);">061 417 3018</a> (Mzolisi)</div></div>
+          <div class="info-item"><i class="fas fa-map-marker-alt"></i><div><strong>Address</strong><br><span style="color:var(--text-secondary);">30 The Straight, Fourways, South Africa</span></div></div>
           <div class="info-item" style="border-bottom:none;"><i class="fas fa-shield-alt"></i><div><strong>Verified &amp; Secure</strong><br><span style="color:var(--text-secondary);">POPIA compliant · ISO 27001 aligned</span></div></div>
           <div style="margin-top:20px; display:flex; gap:12px; flex-wrap:wrap;">
             <a href="https://wa.me/27735166652" target="_blank" class="glass-btn" style="background:rgba(37,211,102,0.08); border-color:#25D366; color:#25D366;"><i class="fab fa-whatsapp"></i> WhatsApp</a>
-            <a href="mailto:justicetsprop@gmail.com" class="glass-btn"><i class="fas fa-envelope"></i> Email</a>
+            <a href="mailto:info@techpro-inv.co.za" class="glass-btn"><i class="fas fa-envelope"></i> Email</a>
           </div>
-          <!-- GOOGLE MAP EMBED — Rocla Road, Crystal Park -->
+          <!-- GOOGLE MAP — FOURWAYS -->
           <div class="map-container">
             <iframe
-              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3580.655850864997!2d28.4296931!3d-26.1837248!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjbCsDExJzAxLjQiUyAyOMKwMjUnNDYuOSJF!5e0!3m2!1sen!2sza!4v1700000000000"
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3580.7734!2d28.0194!3d-26.0245!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1e9576b9f3b8f8b5%3A0x8b7f8b7f8b7f8b7f!2sFourways%2C%20Sandton%2C%20South%20Africa!5e0!3m2!1sen!2sza!4v1700000000000"
               allowfullscreen=""
               loading="lazy"
               referrerpolicy="no-referrer-when-downgrade"
-              title="Ezweni Commodities Location — Rocla Road, Crystal Park">
+              title="Africom Exchange Location — Fourways, South Africa">
             </iframe>
           </div>
         </div>
@@ -1240,10 +1121,10 @@
     <div class="container">
       <div class="footer-grid">
         <div>
-          <h4>Ezweni Commodities</h4>
-          <p style="color:var(--text-secondary);font-size:14px;">Africa's trusted hub for verified commodities, minerals, equipment, property and assets. Coordinating trade across the continent.</p>
-          <p style="color:var(--text-muted);font-size:13px;margin-top:12px;">Rocla Road, Crystal Park, South Africa</p>
-          <p style="color:var(--text-muted);font-size:13px;">info@ezweni.co.za</p>
+          <h4>Africom Exchange</h4>
+          <p style="color:var(--text-secondary);font-size:14px;">Africa's trusted hub for verified commodities, minerals, equipment, and assets. Coordinating trade across the continent.</p>
+          <p style="color:var(--text-muted);font-size:13px;margin-top:12px;">30 The Straight, Fourways, South Africa</p>
+          <p style="color:var(--text-muted);font-size:13px;">info@techpro-inv.co.za</p>
         </div>
         <div>
           <h4>Resources</h4>
@@ -1269,7 +1150,7 @@
         </div>
       </div>
       <div class="footer-bottom">
-        <p>© 2026 Ezweni Commodities. All rights reserved.</p>
+        <p>© 2026 Africom Exchange. All rights reserved.</p>
         <p style="font-size:11px;color:var(--text-muted);">Commodity prices are indicative only. Not financial advice.</p>
         <p style="font-size:11px;color:var(--text-muted);margin-top:8px;">🔒 POPIA · GDPR Aligned · ISO 27001 Aligned · SOC 2 Aligned</p>
       </div>
